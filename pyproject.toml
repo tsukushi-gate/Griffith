@@ -37,7 +37,7 @@ dependencies = [
     "tqdm",
     # 0.25系はWindowsでwandb-coreサービスが起動せずwandb.initが無限ハング
     # (実測、0.24.0/0.19.11は正常。LUT パック較正レポート)
-    "wandb<0.32",
+    "wandb<0.33",
     # torchはコア依存。pip install griffith-logic だけで
     # import griffith_logic が動く必要があるため。
     # 下限を2.8.0に据え置く理由(>=2.13.0への引き上げを検討・見送り):
